@@ -1,0 +1,47 @@
+# Core Dependencies
+python-dotenv==1.0.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# PDF Processing
+PyPDF2==3.0.1
+pdfplumber==0.10.3
+pdf2image==1.16.3
+pytesseract==0.3.10
+pillow==10.1.0
+
+# OpenAI and LLM
+openai==1.6.1
+tiktoken==0.5.2
+
+# Redis
+redis==5.0.1
+hiredis==2.3.2
+
+# API Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+sse-starlette==1.8.2
+python-multipart==0.0.6
+
+# Utilities
+tenacity==8.2.3
+aiofiles==23.2.1
+httpx==0.26.0
+
+# Logging and Monitoring
+structlog==24.1.0
+python-json-logger==2.0.7
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.23.3
+pytest-cov==4.1.0
+pytest-mock==3.12.0
+httpx==0.26.0
+
+# Development
+black==23.12.1
+flake8==7.0.0
+mypy==1.8.0
+isort==5.13.2
